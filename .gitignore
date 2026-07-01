@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+mlruns/
+
+models/*.pkl
+.env
+.DS_Dtore
+.vscode/
+.idea/
